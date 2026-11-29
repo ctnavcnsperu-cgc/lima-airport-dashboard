@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "29/11/2026 13:40:43",
-    "conteo": 389,
+    "ultima_sincronizacion": "29/11/2026 13:50:47",
+    "conteo": 390,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -3890,6 +3890,16 @@
             "ciudad": "CHICLAYO",
             "vuelo": "2I2124",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "29/11/2026",
+            "hora_prog": "16:55",
+            "hora_real": "",
+            "ciudad": "AREQUIPA",
+            "vuelo": "LA2115",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
