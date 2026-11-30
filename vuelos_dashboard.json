@@ -1,20 +1,10 @@
 {
-    "ultima_sincronizacion": "29/11/2026 23:50:53",
-    "conteo": 9,
+    "ultima_sincronizacion": "30/11/2026 00:01:12",
+    "conteo": 8,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "29/11/2026",
-            "hora_prog": "05:55",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "H25003",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "29/11/2026",
+            "fecha": "30/11/2026",
             "hora_prog": "07:15",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -24,7 +14,7 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "29/11/2026",
+            "fecha": "30/11/2026",
             "hora_prog": "07:20",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -33,8 +23,28 @@
             "estado": "CANCELADO"
         },
         {
+            "tipo": "SALIDAS",
+            "fecha": "30/11/2026",
+            "hora_prog": "11:55",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4222",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "30/11/2026",
+            "hora_prog": "19:05",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3243",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
             "tipo": "LLEGADAS",
-            "fecha": "29/11/2026",
+            "fecha": "30/11/2026",
             "hora_prog": "10:05",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -44,7 +54,7 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "29/11/2026",
+            "fecha": "30/11/2026",
             "hora_prog": "10:20",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -53,43 +63,23 @@
             "estado": "CANCELADO"
         },
         {
-            "tipo": "SALIDAS",
-            "fecha": "29/11/2026",
-            "hora_prog": "16:55",
+            "tipo": "LLEGADAS",
+            "fecha": "30/11/2026",
+            "hora_prog": "14:10",
             "hora_real": "",
-            "ciudad": "AREQUIPA",
-            "vuelo": "LA2115",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "29/11/2026",
-            "hora_prog": "14:20",
-            "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2131",
-            "aerolinea": "LATAM Airlines",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4223",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "29/11/2026",
-            "hora_prog": "17:25",
+            "fecha": "30/11/2026",
+            "hora_prog": "22:10",
             "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2132",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "29/11/2026",
-            "hora_prog": "20:40",
-            "hora_real": "",
-            "ciudad": "AREQUIPA",
-            "vuelo": "LA2114",
-            "aerolinea": "LATAM Airlines",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3244",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         }
     ]
