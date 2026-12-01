@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/12/2026 17:51:02",
-    "conteo": 424,
+    "ultima_sincronizacion": "01/12/2026 18:01:15",
+    "conteo": 425,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4240,6 +4240,16 @@
             "ciudad": "CUSCO",
             "vuelo": "H25029",
             "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "18:50",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2157",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
