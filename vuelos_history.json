@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/12/2026 06:40:47",
-    "conteo": 420,
+    "ultima_sincronizacion": "01/12/2026 06:51:00",
+    "conteo": 422,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4199,6 +4199,26 @@
             "hora_real": "",
             "ciudad": "CAJAMARCA",
             "vuelo": "LA2290",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "08:01",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2291",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "08:50",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2007",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
