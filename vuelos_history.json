@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/12/2026 18:20:54",
-    "conteo": 425,
+    "ultima_sincronizacion": "01/12/2026 18:31:05",
+    "conteo": 428,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4249,6 +4249,36 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2157",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "18:42",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "H25015",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "19:30",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2134",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "19:40",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2276",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
