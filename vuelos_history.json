@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/12/2026 07:21:07",
-    "conteo": 422,
+    "ultima_sincronizacion": "01/12/2026 07:31:09",
+    "conteo": 423,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4219,6 +4219,16 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2007",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/12/2026",
+            "hora_prog": "12:55",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2008",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
