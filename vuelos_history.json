@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "30/11/2026 20:01:08",
-    "conteo": 403,
+    "ultima_sincronizacion": "30/11/2026 20:10:47",
+    "conteo": 404,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4030,6 +4030,16 @@
             "ciudad": "TARAPOTO",
             "vuelo": "JA7259",
             "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "30/11/2026",
+            "hora_prog": "21:10",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2200",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
