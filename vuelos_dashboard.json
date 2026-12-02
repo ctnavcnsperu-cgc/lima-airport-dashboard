@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "02/12/2026 09:01:24",
-    "conteo": 11,
+    "ultima_sincronizacion": "02/12/2026 09:21:09",
+    "conteo": 12,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -109,6 +109,16 @@
             "hora_real": "",
             "ciudad": "ANTA - HUARAZ",
             "vuelo": "LA2060",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "02/12/2026",
+            "hora_prog": "14:55",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "LA2016",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
