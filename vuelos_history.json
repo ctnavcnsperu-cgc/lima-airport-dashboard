@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "02/12/2026 13:41:00",
-    "conteo": 443,
+    "ultima_sincronizacion": "02/12/2026 13:51:02",
+    "conteo": 444,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4429,6 +4429,16 @@
             "hora_real": "",
             "ciudad": "CHICLAYO",
             "vuelo": "LA2016",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/12/2026",
+            "hora_prog": "15:05",
+            "hora_real": "",
+            "ciudad": "AREQUIPA",
+            "vuelo": "LA2113",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
