@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "03/12/2026 11:51:04",
-    "conteo": 461,
+    "ultima_sincronizacion": "03/12/2026 12:01:04",
+    "conteo": 462,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4609,6 +4609,16 @@
             "hora_real": "",
             "ciudad": "TUMBES",
             "vuelo": "LA2074",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "03/12/2026",
+            "hora_prog": "23:20",
+            "hora_real": "",
+            "ciudad": "TALARA",
+            "vuelo": "LA2256",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
