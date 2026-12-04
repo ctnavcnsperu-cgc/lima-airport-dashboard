@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 18:20:56",
-    "conteo": 18,
+    "ultima_sincronizacion": "04/12/2026 18:30:59",
+    "conteo": 19,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -180,6 +180,16 @@
             "ciudad": "TINGO MARIA",
             "vuelo": "MARÍA 4A4026",
             "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "23:20",
+            "hora_real": "",
+            "ciudad": "TALARA",
+            "vuelo": "LA2256",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
