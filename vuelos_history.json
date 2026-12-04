@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 14:51:00",
-    "conteo": 478,
+    "ultima_sincronizacion": "04/12/2026 15:00:54",
+    "conteo": 480,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4779,6 +4779,26 @@
             "hora_real": "",
             "ciudad": "PIA",
             "vuelo": "S4A1985",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "19:05",
+            "hora_real": "",
+            "ciudad": "TALARA",
+            "vuelo": "LA2255",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "17:35",
+            "hora_real": "",
+            "ciudad": "TINGO MARIA",
+            "vuelo": "MARÍA 4A4026",
             "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         }
