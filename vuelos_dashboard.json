@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 10:50:55",
-    "conteo": 14,
+    "ultima_sincronizacion": "04/12/2026 11:01:00",
+    "conteo": 15,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -140,6 +140,16 @@
             "ciudad": "ANDAHUAYLAS",
             "vuelo": "4A4072",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "14:55",
+            "hora_real": "",
+            "ciudad": "TINGO MARIA",
+            "vuelo": "MARÍA 4A4023",
+            "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         }
     ]
