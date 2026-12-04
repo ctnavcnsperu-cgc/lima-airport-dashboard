@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 07:10:50",
-    "conteo": 473,
+    "ultima_sincronizacion": "04/12/2026 07:20:57",
+    "conteo": 475,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4730,6 +4730,26 @@
             "ciudad": "ANDAHUAYLAS",
             "vuelo": "4A4071",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "10:35",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "JA7226",
+            "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "14:35",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "JA7227",
+            "aerolinea": "JetSmart",
             "estado": "CANCELADO"
         }
     ]
