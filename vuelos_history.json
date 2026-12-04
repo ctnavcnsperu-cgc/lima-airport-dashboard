@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 13:00:52",
-    "conteo": 477,
+    "ultima_sincronizacion": "04/12/2026 13:10:57",
+    "conteo": 478,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4769,6 +4769,16 @@
             "hora_real": "",
             "ciudad": "TINGO MARIA",
             "vuelo": "MARÍA 4A4023",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "12:30",
+            "hora_real": "",
+            "ciudad": "PIA",
+            "vuelo": "S4A1985",
             "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         }
