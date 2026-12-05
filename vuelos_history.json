@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "05/12/2026 02:20:53",
-    "conteo": 500,
+    "ultima_sincronizacion": "05/12/2026 02:30:50",
+    "conteo": 501,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4999,6 +4999,16 @@
             "hora_real": "",
             "ciudad": "PIURA",
             "vuelo": "LA2309",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "05/12/2026",
+            "hora_prog": "08:05",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2130",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
