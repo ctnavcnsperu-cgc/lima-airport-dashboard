@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "05/12/2026 17:00:59",
-    "conteo": 17,
+    "ultima_sincronizacion": "05/12/2026 17:10:55",
+    "conteo": 18,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -170,6 +170,16 @@
             "ciudad": "CHACHAPOYAS",
             "vuelo": "4A4002",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "05/12/2026",
+            "hora_prog": "19:00",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2297",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
