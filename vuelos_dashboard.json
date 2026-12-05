@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "05/12/2026 08:30:57",
-    "conteo": 13,
+    "ultima_sincronizacion": "05/12/2026 08:40:58",
+    "conteo": 14,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -130,6 +130,16 @@
             "ciudad": "CUSCO",
             "vuelo": "LA2129",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "05/12/2026",
+            "hora_prog": "08:40",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4001",
+            "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
     ]
