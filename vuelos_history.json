@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 19:20:45",
-    "conteo": 481,
+    "ultima_sincronizacion": "04/12/2026 19:31:04",
+    "conteo": 485,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4809,6 +4809,46 @@
             "hora_real": "",
             "ciudad": "TALARA",
             "vuelo": "LA2256",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "19:00",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2308",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "20:50",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2236",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "21:00",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2304",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "20:40",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2305",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
