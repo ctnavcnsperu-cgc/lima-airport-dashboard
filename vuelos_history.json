@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 20:20:50",
-    "conteo": 487,
+    "ultima_sincronizacion": "04/12/2026 20:30:59",
+    "conteo": 489,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -4870,6 +4870,26 @@
             "ciudad": "PIURA",
             "vuelo": "LA2309",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "21:08",
+            "hora_real": "",
+            "ciudad": "TUMBES",
+            "vuelo": "H25324",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "22:25",
+            "hora_real": "",
+            "ciudad": "TUMBES",
+            "vuelo": "H25325",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
