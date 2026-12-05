@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "04/12/2026 19:50:47",
-    "conteo": 24,
+    "ultima_sincronizacion": "04/12/2026 20:00:49",
+    "conteo": 25,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -239,6 +239,16 @@
             "hora_real": "",
             "ciudad": "PIURA",
             "vuelo": "LA2237",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "04/12/2026",
+            "hora_prog": "22:55",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2309",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
