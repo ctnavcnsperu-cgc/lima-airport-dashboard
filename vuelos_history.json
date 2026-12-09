@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "09/12/2026 12:50:54",
-    "conteo": 34,
+    "ultima_sincronizacion": "09/12/2026 13:01:01",
+    "conteo": 36,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -339,6 +339,26 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2121",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "09/12/2026",
+            "hora_prog": "15:35",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "LA2312",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "09/12/2026",
+            "hora_prog": "19:05",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "LA2313",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
