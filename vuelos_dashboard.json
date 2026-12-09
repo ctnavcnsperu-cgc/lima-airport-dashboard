@@ -1,50 +1,20 @@
 {
-    "ultima_sincronizacion": "08/12/2026 23:50:45",
-    "conteo": 25,
+    "ultima_sincronizacion": "09/12/2026 00:01:15",
+    "conteo": 6,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "05:05",
+            "fecha": "09/12/2026",
+            "hora_prog": "07:20",
             "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "H25420",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "07:55",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3147",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2123",
             "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "09:30",
-            "hora_real": "",
-            "ciudad": "PIURA",
-            "vuelo": "H25220",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "10:25",
-            "hora_real": "",
-            "ciudad": "MALVINA",
-            "vuelo": "S4A066",
-            "aerolinea": "AEROLÍNEA",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
+            "fecha": "09/12/2026",
             "hora_prog": "12:35",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -54,67 +24,17 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "14:35",
-            "hora_real": "",
-            "ciudad": "AYACUCHO",
-            "vuelo": "H25209",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "14:55",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "4A4043",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "17:15",
-            "hora_real": "",
-            "ciudad": "TALARA",
-            "vuelo": "H25460",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "18:50",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "2I2225",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "19:05",
+            "fecha": "09/12/2026",
+            "hora_prog": "14:05",
             "hora_real": "",
             "ciudad": "TARAPOTO",
-            "vuelo": "2I3243",
+            "vuelo": "2I3143",
             "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "08:25",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "H25421",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
+            "fecha": "09/12/2026",
             "hora_prog": "10:05",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -124,132 +44,22 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "10:50",
+            "fecha": "09/12/2026",
+            "hora_prog": "10:20",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2124",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "09/12/2026",
+            "hora_prog": "17:00",
             "hora_real": "",
             "ciudad": "TARAPOTO",
-            "vuelo": "2I3148",
+            "vuelo": "2I3144",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "13:00",
-            "hora_real": "",
-            "ciudad": "MALVINA",
-            "vuelo": "S4A067",
-            "aerolinea": "AEROLÍNEA",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "13:35",
-            "hora_real": "",
-            "ciudad": "PIURA",
-            "vuelo": "H25221",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "17:20",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "4A4044",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "17:25",
-            "hora_real": "",
-            "ciudad": "AYACUCHO",
-            "vuelo": "H25210",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "22:00",
-            "hora_real": "",
-            "ciudad": "TALARA",
-            "vuelo": "H25461",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "22:00",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "2I2226",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "22:10",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3244",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "16:35",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2276",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "20:30",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2277",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "17:20",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "LA2213",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "20:40",
-            "hora_real": "",
-            "ciudad": "AREQUIPA",
-            "vuelo": "LA2114",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "08/12/2026",
-            "hora_prog": "20:45",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "LA2214",
-            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
