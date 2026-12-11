@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "11/12/2026 18:21:00",
-    "conteo": 53,
+    "ultima_sincronizacion": "11/12/2026 18:30:53",
+    "conteo": 55,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -529,6 +529,26 @@
             "hora_real": "",
             "ciudad": "AREQUIPA",
             "vuelo": "LA2102",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "11/12/2026",
+            "hora_prog": "20:13",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2276",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "11/12/2026",
+            "hora_prog": "20:30",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2277",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
