@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "14/12/2026 15:01:08",
-    "conteo": 10,
+    "ultima_sincronizacion": "14/12/2026 15:10:47",
+    "conteo": 12,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -100,6 +100,26 @@
             "ciudad": "PIURA",
             "vuelo": "JA7221",
             "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "13:30",
+            "hora_real": "",
+            "ciudad": "TRUJILLO",
+            "vuelo": "4A1875",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "17:30",
+            "hora_real": "",
+            "ciudad": "PIA",
+            "vuelo": "S4A1875",
+            "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         }
     ]
