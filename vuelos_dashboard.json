@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "14/12/2026 09:01:07",
-    "conteo": 8,
+    "ultima_sincronizacion": "14/12/2026 09:11:02",
+    "conteo": 10,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -80,6 +80,26 @@
             "ciudad": "IQUITOS",
             "vuelo": "H25361",
             "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "15:25",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "JA7220",
+            "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "19:20",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "JA7221",
+            "aerolinea": "JetSmart",
             "estado": "CANCELADO"
         }
     ]
