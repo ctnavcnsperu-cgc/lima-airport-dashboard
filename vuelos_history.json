@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "14/12/2026 16:31:12",
-    "conteo": 86,
+    "ultima_sincronizacion": "14/12/2026 16:40:53",
+    "conteo": 88,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -860,6 +860,26 @@
             "ciudad": "PIA",
             "vuelo": "S4A1875",
             "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "17:10",
+            "hora_real": "",
+            "ciudad": "AYACUCHO",
+            "vuelo": "H25209",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "14/12/2026",
+            "hora_prog": "17:25",
+            "hora_real": "",
+            "ciudad": "AYACUCHO",
+            "vuelo": "H25210",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
