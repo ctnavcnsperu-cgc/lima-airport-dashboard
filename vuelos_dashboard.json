@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "15/12/2026 15:50:50",
-    "conteo": 15,
+    "ultima_sincronizacion": "15/12/2026 16:00:58",
+    "conteo": 17,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -150,6 +150,26 @@
             "ciudad": "CHICLAYO",
             "vuelo": "JA7162",
             "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "15/12/2026",
+            "hora_prog": "13:55",
+            "hora_real": "",
+            "ciudad": "NUEVO MUNDO",
+            "vuelo": "4A072",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "15/12/2026",
+            "hora_prog": "16:40",
+            "hora_real": "",
+            "ciudad": "NUEVO MUNDO",
+            "vuelo": "4A073",
+            "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
     ]
