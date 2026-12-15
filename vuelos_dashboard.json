@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "15/12/2026 14:41:04",
-    "conteo": 14,
+    "ultima_sincronizacion": "15/12/2026 14:51:02",
+    "conteo": 15,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -140,6 +140,16 @@
             "ciudad": "CUSCO",
             "vuelo": "LA2129",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "15/12/2026",
+            "hora_prog": "20:20",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "JA7162",
+            "aerolinea": "JetSmart",
             "estado": "CANCELADO"
         }
     ]
