@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 02:10:55",
-    "conteo": 124,
+    "ultima_sincronizacion": "17/12/2026 02:21:12",
+    "conteo": 128,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1239,6 +1239,46 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2130",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "14:10",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "LA2087",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "18:10",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "LA2310",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "17:30",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "LA2088",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "21:40",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "LA2311",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
