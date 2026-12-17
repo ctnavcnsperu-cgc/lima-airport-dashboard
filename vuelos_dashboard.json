@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 01:11:27",
-    "conteo": 5,
+    "ultima_sincronizacion": "17/12/2026 01:21:03",
+    "conteo": 6,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -49,6 +49,16 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2129",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "08:05",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2130",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
