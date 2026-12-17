@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 14:30:49",
-    "conteo": 134,
+    "ultima_sincronizacion": "17/12/2026 14:41:14",
+    "conteo": 135,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1340,6 +1340,16 @@
             "ciudad": "TUMBES",
             "vuelo": "LA2083",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "14:55",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "4A4043",
+            "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
     ]
