@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 00:31:16",
-    "conteo": 122,
+    "ultima_sincronizacion": "17/12/2026 00:41:00",
+    "conteo": 123,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1220,6 +1220,16 @@
             "ciudad": "CHICLAYO",
             "vuelo": "2I2226",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "12:00",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2129",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
