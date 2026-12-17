@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 13:21:15",
-    "conteo": 14,
+    "ultima_sincronizacion": "17/12/2026 13:30:57",
+    "conteo": 16,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -139,6 +139,26 @@
             "hora_real": "",
             "ciudad": "PUCALLPA",
             "vuelo": "LA2031",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "13:45",
+            "hora_real": "",
+            "ciudad": "TUMBES",
+            "vuelo": "LA2084",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "18:05",
+            "hora_real": "",
+            "ciudad": "TUMBES",
+            "vuelo": "LA2083",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
