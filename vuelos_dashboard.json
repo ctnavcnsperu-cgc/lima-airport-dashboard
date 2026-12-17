@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 14:41:14",
-    "conteo": 17,
+    "ultima_sincronizacion": "17/12/2026 14:50:50",
+    "conteo": 18,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -169,6 +169,16 @@
             "hora_real": "",
             "ciudad": "HUANUCO",
             "vuelo": "4A4043",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "17:20",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "4A4044",
             "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
