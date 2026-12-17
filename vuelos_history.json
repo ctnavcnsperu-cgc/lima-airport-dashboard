@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 04:31:30",
-    "conteo": 128,
+    "ultima_sincronizacion": "17/12/2026 04:40:58",
+    "conteo": 129,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1279,6 +1279,16 @@
             "hora_real": "",
             "ciudad": "CHICLAYO",
             "vuelo": "LA2311",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "08:45",
+            "hora_real": "",
+            "ciudad": "TRUJILLO",
+            "vuelo": "LA2045",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
