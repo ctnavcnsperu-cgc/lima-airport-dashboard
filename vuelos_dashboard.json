@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 05:01:13",
-    "conteo": 9,
+    "ultima_sincronizacion": "18/12/2026 05:11:38",
+    "conteo": 10,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -86,6 +86,16 @@
             "tipo": "SALIDAS",
             "fecha": "18/12/2026",
             "hora_prog": "06:30",
+            "hora_real": "",
+            "ciudad": "CHAGUA",
+            "vuelo": "L4A1983",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "09:30",
             "hora_real": "",
             "ciudad": "CHAGUA",
             "vuelo": "L4A1983",
