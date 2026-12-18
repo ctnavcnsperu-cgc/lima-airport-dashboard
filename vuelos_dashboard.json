@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 15:01:21",
-    "conteo": 14,
+    "ultima_sincronizacion": "18/12/2026 15:11:04",
+    "conteo": 15,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -139,6 +139,16 @@
             "hora_real": "",
             "ciudad": "PUCALLPA",
             "vuelo": "LA2360",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "18:40",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "LA2361",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
