@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 04:41:01",
-    "conteo": 146,
+    "ultima_sincronizacion": "18/12/2026 04:51:05",
+    "conteo": 147,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1460,6 +1460,16 @@
             "ciudad": "CUSCO",
             "vuelo": "LA2129",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "06:30",
+            "hora_real": "",
+            "ciudad": "CHAGUA",
+            "vuelo": "L4A1983",
+            "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         }
     ]
