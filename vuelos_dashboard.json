@@ -1,20 +1,20 @@
 {
-    "ultima_sincronizacion": "17/12/2026 23:50:51",
-    "conteo": 20,
+    "ultima_sincronizacion": "18/12/2026 00:01:20",
+    "conteo": 6,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "14:05",
+            "fecha": "18/12/2026",
+            "hora_prog": "11:55",
             "hora_real": "",
-            "ciudad": "PIURA",
-            "vuelo": "JA7224",
-            "aerolinea": "JetSmart",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4222",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
+            "fecha": "18/12/2026",
             "hora_prog": "18:50",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -23,18 +23,28 @@
             "estado": "CANCELADO"
         },
         {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "18:00",
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "19:05",
             "hora_real": "",
-            "ciudad": "PIURA",
-            "vuelo": "JA7225",
-            "aerolinea": "JetSmart",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3243",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
+            "fecha": "18/12/2026",
+            "hora_prog": "14:10",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4223",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "18/12/2026",
             "hora_prog": "22:00",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -44,162 +54,12 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "12:00",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2129",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "08:05",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2130",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "14:10",
+            "fecha": "18/12/2026",
+            "hora_prog": "22:10",
             "hora_real": "",
             "ciudad": "TARAPOTO",
-            "vuelo": "LA2087",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "18:10",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "LA2310",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "17:30",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "LA2088",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "21:40",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "LA2311",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "08:45",
-            "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2045",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "11:55",
-            "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2046",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "12:00",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "LA2030",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "15:05",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "LA2031",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "13:45",
-            "hora_real": "",
-            "ciudad": "TUMBES",
-            "vuelo": "LA2084",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "18:05",
-            "hora_real": "",
-            "ciudad": "TUMBES",
-            "vuelo": "LA2083",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "14:55",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "4A4043",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "17:20",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "4A4044",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "17:15",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "2I4221",
+            "vuelo": "2I3244",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "17/12/2026",
-            "hora_prog": "19:10",
-            "hora_real": "",
-            "ciudad": "TACNA",
-            "vuelo": "H25191",
-            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
