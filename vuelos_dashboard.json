@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 18:30:47",
-    "conteo": 15,
+    "ultima_sincronizacion": "18/12/2026 18:41:05",
+    "conteo": 16,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -149,6 +149,16 @@
             "hora_real": "",
             "ciudad": "PUCALLPA",
             "vuelo": "LA2361",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "19:40",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2021",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
