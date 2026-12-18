@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "17/12/2026 19:20:53",
-    "conteo": 18,
+    "ultima_sincronizacion": "17/12/2026 19:31:35",
+    "conteo": 19,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -180,6 +180,16 @@
             "ciudad": "HUANUCO",
             "vuelo": "4A4044",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "17/12/2026",
+            "hora_prog": "17:15",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4221",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         }
     ]
