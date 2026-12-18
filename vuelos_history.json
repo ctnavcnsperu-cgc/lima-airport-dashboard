@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 07:51:01",
-    "conteo": 148,
+    "ultima_sincronizacion": "18/12/2026 08:01:16",
+    "conteo": 150,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1480,6 +1480,26 @@
             "ciudad": "CHAGUA",
             "vuelo": "L4A1983",
             "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "12:20",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2356",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "15:55",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2357",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
