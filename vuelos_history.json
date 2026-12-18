@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 13:50:50",
-    "conteo": 151,
+    "ultima_sincronizacion": "18/12/2026 14:01:04",
+    "conteo": 152,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1509,6 +1509,16 @@
             "hora_real": "",
             "ciudad": "AYACUCHO",
             "vuelo": "LA2183",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "15:35",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "LA2360",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
