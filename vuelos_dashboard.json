@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "18/12/2026 20:01:10",
-    "conteo": 16,
+    "ultima_sincronizacion": "18/12/2026 20:11:14",
+    "conteo": 17,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -159,6 +159,16 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2021",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "18/12/2026",
+            "hora_prog": "19:35",
+            "hora_real": "",
+            "ciudad": "AREQUIPA",
+            "vuelo": "LA2812",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
