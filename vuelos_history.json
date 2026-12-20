@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "20/12/2026 13:31:00",
-    "conteo": 161,
+    "ultima_sincronizacion": "20/12/2026 13:41:16",
+    "conteo": 162,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1609,6 +1609,16 @@
             "hora_real": "",
             "ciudad": "IQUITOS",
             "vuelo": "LA2040",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "20/12/2026",
+            "hora_prog": "15:05",
+            "hora_real": "",
+            "ciudad": "AREQUIPA",
+            "vuelo": "LA2113",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
