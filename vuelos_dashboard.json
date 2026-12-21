@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "21/12/2026 16:21:04",
-    "conteo": 8,
+    "ultima_sincronizacion": "21/12/2026 16:31:19",
+    "conteo": 10,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -80,6 +80,26 @@
             "ciudad": "CAJAMARCA",
             "vuelo": "LA2018",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "21/12/2026",
+            "hora_prog": "17:00",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "H25025",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "21/12/2026",
+            "hora_prog": "16:50",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "H25026",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
