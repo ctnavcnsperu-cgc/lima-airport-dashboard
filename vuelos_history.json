@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "21/12/2026 09:11:01",
-    "conteo": 168,
+    "ultima_sincronizacion": "21/12/2026 09:21:29",
+    "conteo": 169,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1679,6 +1679,16 @@
             "hora_real": "",
             "ciudad": "IQUITOS",
             "vuelo": "LA2066",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "21/12/2026",
+            "hora_prog": "16:20",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2121",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
