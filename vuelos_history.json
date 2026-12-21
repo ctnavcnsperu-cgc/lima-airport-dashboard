@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "21/12/2026 15:11:24",
-    "conteo": 169,
+    "ultima_sincronizacion": "21/12/2026 15:21:04",
+    "conteo": 170,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1689,6 +1689,16 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2121",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "21/12/2026",
+            "hora_prog": "16:00",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2017",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
