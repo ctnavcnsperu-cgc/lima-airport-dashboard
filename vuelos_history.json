@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "21/12/2026 08:11:06",
-    "conteo": 165,
+    "ultima_sincronizacion": "21/12/2026 08:21:03",
+    "conteo": 166,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1650,6 +1650,16 @@
             "ciudad": "CHICLAYO",
             "vuelo": "2I2226",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "21/12/2026",
+            "hora_prog": "06:45",
+            "hora_real": "",
+            "ciudad": "IQUITOS",
+            "vuelo": "LA2065",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
