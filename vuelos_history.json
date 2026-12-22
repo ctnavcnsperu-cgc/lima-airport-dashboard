@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "22/12/2026 17:50:51",
-    "conteo": 177,
+    "ultima_sincronizacion": "22/12/2026 18:01:15",
+    "conteo": 179,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1770,6 +1770,26 @@
             "ciudad": "CHICLAYO",
             "vuelo": "2I2226",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "22/12/2026",
+            "hora_prog": "19:20",
+            "hora_real": "",
+            "ciudad": "TALARA",
+            "vuelo": "LA2194",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "22/12/2026",
+            "hora_prog": "20:15",
+            "hora_real": "",
+            "ciudad": "TALARA",
+            "vuelo": "LA2195",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
