@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "23/12/2026 18:00:51",
-    "conteo": 179,
+    "ultima_sincronizacion": "23/12/2026 18:11:07",
+    "conteo": 180,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -1790,6 +1790,16 @@
             "ciudad": "TALARA",
             "vuelo": "LA2195",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "23/12/2026",
+            "hora_prog": "19:20",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "H25016",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
