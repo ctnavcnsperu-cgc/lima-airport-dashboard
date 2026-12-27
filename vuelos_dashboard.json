@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "27/12/2026 11:20:53",
-    "conteo": 13,
+    "ultima_sincronizacion": "27/12/2026 11:31:23",
+    "conteo": 14,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -129,6 +129,16 @@
             "hora_real": "",
             "ciudad": "HUANUCO",
             "vuelo": "2I4223",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "27/12/2026",
+            "hora_prog": "09:45",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4121",
             "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         }
