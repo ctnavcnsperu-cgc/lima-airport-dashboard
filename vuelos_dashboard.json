@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "27/12/2026 15:30:49",
-    "conteo": 14,
+    "ultima_sincronizacion": "27/12/2026 15:40:56",
+    "conteo": 16,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -140,6 +140,26 @@
             "ciudad": "HUANUCO",
             "vuelo": "2I4121",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "27/12/2026",
+            "hora_prog": "17:15",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2057",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "27/12/2026",
+            "hora_prog": "21:00",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2058",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
