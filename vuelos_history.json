@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "28/12/2026 18:20:55",
-    "conteo": 245,
+    "ultima_sincronizacion": "28/12/2026 18:31:25",
+    "conteo": 246,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2450,6 +2450,16 @@
             "ciudad": "CUSCO",
             "vuelo": "4A2108",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "28/12/2026",
+            "hora_prog": "18:05",
+            "hora_real": "",
+            "ciudad": "JULIACA",
+            "vuelo": "H25168",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
