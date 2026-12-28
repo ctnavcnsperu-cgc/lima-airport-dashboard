@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "28/12/2026 15:41:00",
-    "conteo": 243,
+    "ultima_sincronizacion": "28/12/2026 15:50:51",
+    "conteo": 244,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2430,6 +2430,16 @@
             "ciudad": "NUEVO MUNDO",
             "vuelo": "4A073",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "28/12/2026",
+            "hora_prog": "16:35",
+            "hora_real": "",
+            "ciudad": "JULIACA",
+            "vuelo": "H25167",
+            "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
     ]
