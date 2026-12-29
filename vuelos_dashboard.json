@@ -1,50 +1,20 @@
 {
-    "ultima_sincronizacion": "28/12/2026 23:51:18",
-    "conteo": 18,
+    "ultima_sincronizacion": "29/12/2026 00:01:00",
+    "conteo": 5,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "12:35",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "2I3111",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "16:55",
+            "fecha": "29/12/2026",
+            "hora_prog": "09:40",
             "hora_real": "",
             "ciudad": "CUSCO",
-            "vuelo": "LXJ659",
-            "aerolinea": "Swiss International Air Lines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "18:50",
-            "hora_real": "",
-            "ciudad": "CHICLAYO",
-            "vuelo": "2I2225",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "19:05",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3243",
-            "aerolinea": "Star Peru",
+            "vuelo": "JA7031",
+            "aerolinea": "JetSmart",
             "estado": "CANCELADO"
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
+            "fecha": "29/12/2026",
             "hora_prog": "10:05",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -54,132 +24,32 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
+            "fecha": "29/12/2026",
+            "hora_prog": "13:15",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "JA7030",
+            "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "29/12/2026",
+            "hora_prog": "17:00",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3144",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "29/12/2026",
             "hora_prog": "22:00",
             "hora_real": "",
             "ciudad": "CHICLAYO",
             "vuelo": "2I2226",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "22:10",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3244",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "08:50",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2291",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "08:20",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2290",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "10:00",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2238",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "13:35",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2239",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "15:00",
-            "hora_real": "",
-            "ciudad": "NUEVO MUNDO",
-            "vuelo": "4A072",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "17:35",
-            "hora_real": "",
-            "ciudad": "NUEVO MUNDO",
-            "vuelo": "4A073",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "16:35",
-            "hora_real": "",
-            "ciudad": "JULIACA",
-            "vuelo": "H25167",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "17:45",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "4A2108",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "18:05",
-            "hora_real": "",
-            "ciudad": "JULIACA",
-            "vuelo": "H25168",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "18:10",
-            "hora_real": "",
-            "ciudad": "JULIACA",
-            "vuelo": "LA2209",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "28/12/2026",
-            "hora_prog": "22:15",
-            "hora_real": "",
-            "ciudad": "JULIACA",
-            "vuelo": "LA2210",
-            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
