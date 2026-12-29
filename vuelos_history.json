@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "28/12/2026 20:31:25",
-    "conteo": 247,
+    "ultima_sincronizacion": "28/12/2026 20:41:03",
+    "conteo": 248,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2469,6 +2469,16 @@
             "hora_real": "",
             "ciudad": "JULIACA",
             "vuelo": "LA2209",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "28/12/2026",
+            "hora_prog": "22:15",
+            "hora_real": "",
+            "ciudad": "JULIACA",
+            "vuelo": "LA2210",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
