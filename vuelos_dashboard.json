@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "29/12/2026 15:01:04",
-    "conteo": 7,
+    "ultima_sincronizacion": "29/12/2026 15:11:08",
+    "conteo": 8,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -69,6 +69,16 @@
             "hora_real": "",
             "ciudad": "CUSCO",
             "vuelo": "LA2357",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "29/12/2026",
+            "hora_prog": "15:35",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2356",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
