@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "30/12/2026 16:20:47",
-    "conteo": 265,
+    "ultima_sincronizacion": "30/12/2026 16:31:01",
+    "conteo": 266,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2649,6 +2649,16 @@
             "hora_real": "",
             "ciudad": "NUEVO MUNDO",
             "vuelo": "4A073",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "30/12/2026",
+            "hora_prog": "14:55",
+            "hora_real": "",
+            "ciudad": "NUEVO MUNDO",
+            "vuelo": "4A072",
             "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
