@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "30/12/2026 18:21:14",
-    "conteo": 6,
+    "ultima_sincronizacion": "30/12/2026 18:30:53",
+    "conteo": 7,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -60,6 +60,16 @@
             "ciudad": "NUEVO MUNDO",
             "vuelo": "4A072",
             "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "30/12/2026",
+            "hora_prog": "17:55",
+            "hora_real": "",
+            "ciudad": "AYACUCHO",
+            "vuelo": "LA2185",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
