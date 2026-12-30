@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "30/12/2026 16:01:11",
-    "conteo": 264,
+    "ultima_sincronizacion": "30/12/2026 16:11:03",
+    "conteo": 265,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2640,6 +2640,16 @@
             "ciudad": "TARAPOTO",
             "vuelo": "2I3244",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "30/12/2026",
+            "hora_prog": "17:35",
+            "hora_real": "",
+            "ciudad": "NUEVO MUNDO",
+            "vuelo": "4A073",
+            "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
     ]
