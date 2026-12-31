@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "31/12/2026 12:41:08",
-    "conteo": 7,
+    "ultima_sincronizacion": "31/12/2026 12:51:02",
+    "conteo": 10,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -70,6 +70,36 @@
             "ciudad": "TARAPOTO",
             "vuelo": "2I3244",
             "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "13:50",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2258",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "13:50",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2299",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "11:15",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2259",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
