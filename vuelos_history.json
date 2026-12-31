@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "30/12/2026 23:50:55",
-    "conteo": 267,
+    "ultima_sincronizacion": "31/12/2026 00:01:01",
+    "conteo": 274,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2670,6 +2670,76 @@
             "ciudad": "AYACUCHO",
             "vuelo": "LA2185",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "06:55",
+            "hora_real": "",
+            "ciudad": "PIA",
+            "vuelo": "S4A024",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "12:35",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "2I3111",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "18:50",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2225",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "19:05",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3243",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "10:05",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "2I3112",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "22:00",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2226",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "22:10",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3244",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         }
     ]

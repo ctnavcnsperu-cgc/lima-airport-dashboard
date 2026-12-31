@@ -1,10 +1,30 @@
 {
-    "ultima_sincronizacion": "30/12/2026 23:50:55",
+    "ultima_sincronizacion": "31/12/2026 00:01:01",
     "conteo": 7,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "30/12/2026",
+            "fecha": "31/12/2026",
+            "hora_prog": "06:55",
+            "hora_real": "",
+            "ciudad": "PIA",
+            "vuelo": "S4A024",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "12:35",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "2I3111",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "31/12/2026",
             "hora_prog": "18:50",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -14,7 +34,7 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "30/12/2026",
+            "fecha": "31/12/2026",
             "hora_prog": "19:05",
             "hora_real": "",
             "ciudad": "TARAPOTO",
@@ -24,7 +44,17 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "30/12/2026",
+            "fecha": "31/12/2026",
+            "hora_prog": "10:05",
+            "hora_real": "",
+            "ciudad": "PUCALLPA",
+            "vuelo": "2I3112",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
             "hora_prog": "22:00",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -34,42 +64,12 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "30/12/2026",
+            "fecha": "31/12/2026",
             "hora_prog": "22:10",
             "hora_real": "",
             "ciudad": "TARAPOTO",
             "vuelo": "2I3244",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "30/12/2026",
-            "hora_prog": "17:35",
-            "hora_real": "",
-            "ciudad": "NUEVO MUNDO",
-            "vuelo": "4A073",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "30/12/2026",
-            "hora_prog": "14:55",
-            "hora_real": "",
-            "ciudad": "NUEVO MUNDO",
-            "vuelo": "4A072",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "30/12/2026",
-            "hora_prog": "17:55",
-            "hora_real": "",
-            "ciudad": "AYACUCHO",
-            "vuelo": "LA2185",
-            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
