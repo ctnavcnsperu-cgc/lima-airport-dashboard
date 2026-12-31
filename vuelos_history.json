@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "31/12/2026 12:51:02",
-    "conteo": 277,
+    "ultima_sincronizacion": "31/12/2026 13:01:02",
+    "conteo": 278,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -2769,6 +2769,16 @@
             "hora_real": "",
             "ciudad": "CAJAMARCA",
             "vuelo": "LA2259",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "31/12/2026",
+            "hora_prog": "14:50",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2298",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
