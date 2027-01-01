@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/01/2027 08:31:03",
-    "conteo": 24,
+    "ultima_sincronizacion": "01/01/2027 08:40:58",
+    "conteo": 25,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -240,6 +240,16 @@
             "ciudad": "CAJAMARCA",
             "vuelo": "JA7319",
             "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "11:15",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "LA2259",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
