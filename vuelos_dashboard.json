@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/01/2027 10:50:55",
-    "conteo": 25,
+    "ultima_sincronizacion": "01/01/2027 11:01:00",
+    "conteo": 27,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -249,6 +249,26 @@
             "hora_real": "",
             "ciudad": "CAJAMARCA",
             "vuelo": "LA2259",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "15:30",
+            "hora_real": "",
+            "ciudad": "TRUJILLO",
+            "vuelo": "LA2135",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "18:35",
+            "hora_real": "",
+            "ciudad": "TRUJILLO",
+            "vuelo": "LA2136",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
