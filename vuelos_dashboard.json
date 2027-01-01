@@ -1,20 +1,40 @@
 {
-    "ultima_sincronizacion": "31/12/2026 23:50:48",
-    "conteo": 11,
+    "ultima_sincronizacion": "01/01/2027 00:01:18",
+    "conteo": 15,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
-            "hora_prog": "06:55",
+            "fecha": "01/01/2027",
+            "hora_prog": "06:35",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4120",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "07:30",
             "hora_real": "",
             "ciudad": "PIA",
-            "vuelo": "S4A024",
+            "vuelo": "S4A034",
             "aerolinea": "AEROLÍNEA",
             "estado": "CANCELADO"
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
+            "hora_prog": "07:55",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3115",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/01/2027",
             "hora_prog": "12:35",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -24,7 +44,17 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
+            "hora_prog": "14:55",
+            "hora_real": "",
+            "ciudad": "TINGO MARIA",
+            "vuelo": "MARÍA 4A4023",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/01/2027",
             "hora_prog": "18:50",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -34,7 +64,7 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
             "hora_prog": "19:05",
             "hora_real": "",
             "ciudad": "TARAPOTO",
@@ -44,7 +74,27 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
+            "hora_prog": "08:45",
+            "hora_real": "",
+            "ciudad": "HUANUCO",
+            "vuelo": "2I4121",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "10:00",
+            "hora_real": "",
+            "ciudad": "JULIACA",
+            "vuelo": "LA2206",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
             "hora_prog": "10:05",
             "hora_real": "",
             "ciudad": "PUCALLPA",
@@ -54,7 +104,37 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
+            "hora_prog": "12:35",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4002",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "14:00",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3116",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "17:35",
+            "hora_real": "",
+            "ciudad": "TINGO MARIA",
+            "vuelo": "MARÍA 4A4026",
+            "aerolinea": "AEROLÍNEA",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
             "hora_prog": "22:00",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -64,52 +144,12 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "31/12/2026",
+            "fecha": "01/01/2027",
             "hora_prog": "22:10",
             "hora_real": "",
             "ciudad": "TARAPOTO",
             "vuelo": "2I3244",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
-            "hora_prog": "13:50",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2258",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "31/12/2026",
-            "hora_prog": "13:50",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2299",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "31/12/2026",
-            "hora_prog": "11:15",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2259",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "31/12/2026",
-            "hora_prog": "14:50",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2298",
-            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
     ]
