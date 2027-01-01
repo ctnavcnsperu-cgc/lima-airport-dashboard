@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/01/2027 07:50:59",
-    "conteo": 19,
+    "ultima_sincronizacion": "01/01/2027 08:01:20",
+    "conteo": 21,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -189,6 +189,26 @@
             "hora_real": "",
             "ciudad": "IQUITOS",
             "vuelo": "H25360",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "09:35",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "H25340",
+            "aerolinea": "Sky Airline",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "08:55",
+            "hora_real": "",
+            "ciudad": "CAJAMARCA",
+            "vuelo": "H25341",
             "aerolinea": "Sky Airline",
             "estado": "CANCELADO"
         }
