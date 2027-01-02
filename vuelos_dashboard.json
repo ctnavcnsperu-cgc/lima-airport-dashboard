@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/01/2027 19:20:42",
-    "conteo": 27,
+    "ultima_sincronizacion": "01/01/2027 19:30:51",
+    "conteo": 28,
     "vuelos": [
         {
             "tipo": "SALIDAS",
@@ -269,6 +269,16 @@
             "hora_real": "",
             "ciudad": "TRUJILLO",
             "vuelo": "LA2136",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "01/01/2027",
+            "hora_prog": "21:15",
+            "hora_real": "",
+            "ciudad": "CUSCO",
+            "vuelo": "LA2034",
             "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         }
