@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "02/01/2027 12:30:46",
-    "conteo": 320,
+    "ultima_sincronizacion": "02/01/2027 12:40:57",
+    "conteo": 322,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -3199,6 +3199,26 @@
             "hora_real": "",
             "ciudad": "CHACHAPOYAS",
             "vuelo": "4A4002",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "10:05",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4003",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "13:40",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4004",
             "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
