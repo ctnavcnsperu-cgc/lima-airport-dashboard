@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "02/01/2027 10:11:02",
-    "conteo": 318,
+    "ultima_sincronizacion": "02/01/2027 10:20:48",
+    "conteo": 320,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -3180,6 +3180,26 @@
             "ciudad": "CHICLAYO",
             "vuelo": "LA2275",
             "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "08:40",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4001",
+            "aerolinea": "ATSA Aero Transporte",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "12:35",
+            "hora_real": "",
+            "ciudad": "CHACHAPOYAS",
+            "vuelo": "4A4002",
+            "aerolinea": "ATSA Aero Transporte",
             "estado": "CANCELADO"
         }
     ]
