@@ -1,6 +1,6 @@
 {
-    "ultima_sincronizacion": "01/01/2027 23:50:45",
-    "conteo": 310,
+    "ultima_sincronizacion": "02/01/2027 00:00:58",
+    "conteo": 315,
     "vuelos": [
         {
             "tipo": "LLEGADAS",
@@ -3100,6 +3100,56 @@
             "ciudad": "CUSCO",
             "vuelo": "JA7032",
             "aerolinea": "JetSmart",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "05:25",
+            "hora_real": "",
+            "ciudad": "PIURA",
+            "vuelo": "LA2302",
+            "aerolinea": "LATAM Airlines",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "18:50",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2225",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "SALIDAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "19:05",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3243",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "22:00",
+            "hora_real": "",
+            "ciudad": "CHICLAYO",
+            "vuelo": "2I2226",
+            "aerolinea": "Star Peru",
+            "estado": "CANCELADO"
+        },
+        {
+            "tipo": "LLEGADAS",
+            "fecha": "02/01/2027",
+            "hora_prog": "22:10",
+            "hora_real": "",
+            "ciudad": "TARAPOTO",
+            "vuelo": "2I3244",
+            "aerolinea": "Star Peru",
             "estado": "CANCELADO"
         }
     ]

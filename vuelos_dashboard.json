@@ -1,60 +1,20 @@
 {
-    "ultima_sincronizacion": "01/01/2027 23:50:45",
-    "conteo": 32,
+    "ultima_sincronizacion": "02/01/2027 00:00:58",
+    "conteo": 5,
     "vuelos": [
         {
             "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "06:35",
+            "fecha": "02/01/2027",
+            "hora_prog": "05:25",
             "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "2I4120",
-            "aerolinea": "Star Peru",
+            "ciudad": "PIURA",
+            "vuelo": "LA2302",
+            "aerolinea": "LATAM Airlines",
             "estado": "CANCELADO"
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "07:30",
-            "hora_real": "",
-            "ciudad": "PIA",
-            "vuelo": "S4A034",
-            "aerolinea": "AEROLÍNEA",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "07:55",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3115",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "12:35",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "2I3111",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "14:55",
-            "hora_real": "",
-            "ciudad": "TINGO MARIA",
-            "vuelo": "MARÍA 4A4023",
-            "aerolinea": "AEROLÍNEA",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
+            "fecha": "02/01/2027",
             "hora_prog": "18:50",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -64,7 +24,7 @@
         },
         {
             "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
+            "fecha": "02/01/2027",
             "hora_prog": "19:05",
             "hora_real": "",
             "ciudad": "TARAPOTO",
@@ -74,67 +34,7 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "08:45",
-            "hora_real": "",
-            "ciudad": "HUANUCO",
-            "vuelo": "2I4121",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "10:00",
-            "hora_real": "",
-            "ciudad": "JULIACA",
-            "vuelo": "LA2206",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "10:05",
-            "hora_real": "",
-            "ciudad": "PUCALLPA",
-            "vuelo": "2I3112",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "12:35",
-            "hora_real": "",
-            "ciudad": "CHACHAPOYAS",
-            "vuelo": "4A4002",
-            "aerolinea": "ATSA Aero Transporte",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "14:00",
-            "hora_real": "",
-            "ciudad": "TARAPOTO",
-            "vuelo": "2I3116",
-            "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "17:35",
-            "hora_real": "",
-            "ciudad": "TINGO MARIA",
-            "vuelo": "MARÍA 4A4026",
-            "aerolinea": "AEROLÍNEA",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
+            "fecha": "02/01/2027",
             "hora_prog": "22:00",
             "hora_real": "",
             "ciudad": "CHICLAYO",
@@ -144,182 +44,12 @@
         },
         {
             "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
+            "fecha": "02/01/2027",
             "hora_prog": "22:10",
             "hora_real": "",
             "ciudad": "TARAPOTO",
             "vuelo": "2I3244",
             "aerolinea": "Star Peru",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "08:10",
-            "hora_real": "",
-            "ciudad": "IQUITOS",
-            "vuelo": "LA2231",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "08:10",
-            "hora_real": "",
-            "ciudad": "IQUITOS",
-            "vuelo": "LA2230",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "09:15",
-            "hora_real": "",
-            "ciudad": "IQUITOS",
-            "vuelo": "H25361",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "09:01",
-            "hora_real": "",
-            "ciudad": "IQUITOS",
-            "vuelo": "H25360",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "09:35",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "H25340",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "08:55",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "H25341",
-            "aerolinea": "Sky Airline",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "04:55",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "JA7318",
-            "aerolinea": "JetSmart",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "07:50",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2258",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "08:15",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "JA7319",
-            "aerolinea": "JetSmart",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "11:15",
-            "hora_real": "",
-            "ciudad": "CAJAMARCA",
-            "vuelo": "LA2259",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "15:30",
-            "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2135",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "18:35",
-            "hora_real": "",
-            "ciudad": "TRUJILLO",
-            "vuelo": "LA2136",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "21:15",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2034",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "23:00",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2069",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "23:50",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "LA2070",
-            "aerolinea": "LATAM Airlines",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "SALIDAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "23:30",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "JA7033",
-            "aerolinea": "JetSmart",
-            "estado": "CANCELADO"
-        },
-        {
-            "tipo": "LLEGADAS",
-            "fecha": "01/01/2027",
-            "hora_prog": "23:10",
-            "hora_real": "",
-            "ciudad": "CUSCO",
-            "vuelo": "JA7032",
-            "aerolinea": "JetSmart",
             "estado": "CANCELADO"
         }
     ]
